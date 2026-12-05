@@ -41,7 +41,7 @@ python main.py
 ## Project structure
 
 - `main.py` — data loading, exploration, model training and evaluation
-- `Jupiter.ipynb` — exploratory notebook
+- `Jupyter.ipynb` — exploratory notebook
 - `requirements.txt` — project dependencies
 - `.gitignore` — files excluded from Git
 
